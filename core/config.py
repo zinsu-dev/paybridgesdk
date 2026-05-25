@@ -7,7 +7,7 @@ logger = logging.getLogger("PayBridge")
 class SDKConfig(PayBrigde):
     model_config = ConfigDict(arbitrary_types_allowed=True)
 
-    user_agent: str = "PayBridge SDK/1.0"
+    user_agent: str = "PayBridge SDK/0.0.1"
     default_timeout: float = 30.0
     max_retries: int = 3
     retry_backoff_factor: float = 0.5

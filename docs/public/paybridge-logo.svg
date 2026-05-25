@@ -1,0 +1,15 @@
+<svg width="720" height="180" viewBox="0 0 720 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">PayBridge logo</title>
+  <desc id="desc">Minimal PayBridge logo representing reliable payment gateway routing.</desc>
+  <rect x="18" y="18" width="144" height="144" rx="32" fill="#111827"/>
+  <path d="M48 68C64 52 78 52 94 68C110 84 124 84 140 68" stroke="#10B981" stroke-width="8" stroke-linecap="round"/>
+  <path d="M48 112C64 96 78 96 94 112C110 128 124 128 140 112" stroke="#10B981" stroke-width="8" stroke-linecap="round"/>
+  <path d="M90 68V112" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="48" cy="68" r="7" fill="#F8FAFC"/>
+  <circle cx="48" cy="112" r="7" fill="#F8FAFC"/>
+  <circle cx="140" cy="68" r="7" fill="#F8FAFC"/>
+  <circle cx="140" cy="112" r="7" fill="#F8FAFC"/>
+  <circle cx="90" cy="90" r="12" fill="#111827" stroke="#10B981" stroke-width="8"/>
+  <text x="196" y="88" fill="#111827" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-1.8">PayBridge</text>
+  <text x="200" y="126" fill="#4B5563" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="5.2">ONE API EVERY GATEWAY</text>
+</svg>

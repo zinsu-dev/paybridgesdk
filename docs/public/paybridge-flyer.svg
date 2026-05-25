@@ -1,0 +1,92 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">PayBridge flyer</title>
+  <desc id="desc">A promotional flyer for PayBridge with the motto One API Every Gateway.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1080" y2="1350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6FFFB"/>
+      <stop offset="0.58" stop-color="#F7FAF8"/>
+      <stop offset="1" stop-color="#EEF5FF"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="110" y1="98" x2="970" y2="1252" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101D35"/>
+      <stop offset="1" stop-color="#071018"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="250" y1="250" x2="820" y2="1040" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6AF8D4"/>
+      <stop offset="0.48" stop-color="#20C8A6"/>
+      <stop offset="1" stop-color="#3C82FF"/>
+    </linearGradient>
+    <filter id="shadow" x="46" y="58" width="988" height="1224" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="26"/>
+      <feGaussianBlur stdDeviation="34"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.035 0 0 0 0 0.09 0 0 0 0 0.14 0 0 0 0.18 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <path d="M-70 1038C142 846 314 812 500 906C698 1006 836 958 1152 722" stroke="#DDFBF1" stroke-width="144" stroke-linecap="round"/>
+  <path d="M-62 1058C148 884 324 848 494 932C682 1024 854 972 1140 764" stroke="url(#rail)" stroke-width="10" stroke-linecap="round" opacity="0.42"/>
+
+  <g filter="url(#shadow)">
+    <rect x="84" y="96" width="912" height="1158" rx="44" fill="white"/>
+  </g>
+  <rect x="84" y="96" width="912" height="1158" rx="44" fill="white"/>
+  <rect x="84" y="96" width="912" height="1158" rx="44" stroke="#DCE8DF" stroke-width="2"/>
+
+  <g transform="translate(120 138)">
+    <rect width="104" height="104" rx="28" fill="url(#dark)"/>
+    <path d="M24 69C36.4 43.8 49.9 33.2 66.9 37.2C76.1 39.4 82.5 46 84.8 54.9" stroke="#EAFEF6" stroke-width="8.7" stroke-linecap="round"/>
+    <path d="M24 69C36.4 43.8 49.9 33.2 66.9 37.2C76.1 39.4 82.5 46 84.8 54.9" stroke="url(#rail)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M29.4 44C29.4 39.2 33.2 35.4 38 35.4H57C66.3 35.4 72.7 41.5 72.7 50C72.7 58.6 66.3 64.6 57 64.6H46.2V76.7C46.2 79.7 43.8 82.1 40.8 82.1H29.4V44Z" fill="#F8FFFB"/>
+    <path d="M46.2 47.1H56.5C60.1 47.1 62.7 49.4 62.7 52.5C62.7 55.7 60.1 57.9 56.5 57.9H46.2V47.1Z" fill="#101D35"/>
+    <path d="M53.8 60.3H71.7C76.5 60.3 80.4 64.2 80.4 69V72.4C80.4 77.2 76.5 81.1 71.7 81.1H53.8V60.3Z" fill="url(#rail)"/>
+    <path d="M63.9 70.7H81.5" stroke="#F8FFFB" stroke-width="5.1" stroke-linecap="round"/>
+    <circle cx="24" cy="69" r="5.6" fill="#6AF8D4"/>
+    <circle cx="84.8" cy="54.9" r="5.6" fill="#3C82FF"/>
+    <circle cx="66.9" cy="37.3" r="4.1" fill="#20C8A6"/>
+  </g>
+
+  <text x="250" y="184" fill="#101D35" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="54" font-weight="850" letter-spacing="-1.3">PayBridge</text>
+  <text x="254" y="224" fill="#647267" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="650" letter-spacing="5.8">ONE API EVERY GATEWAY</text>
+
+  <text x="120" y="408" fill="#04A66A" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="850" letter-spacing="3.5">FOR MODERN PAYMENT TEAMS</text>
+  <text x="120" y="528" fill="#101D35" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="91" font-weight="900" letter-spacing="-3.1">One API.</text>
+  <text x="120" y="632" fill="#101D35" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="91" font-weight="900" letter-spacing="-3.1">Every Gateway.</text>
+  <text x="124" y="718" fill="#4C5B52" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="31" font-weight="500">
+    <tspan x="124" dy="0">Integrate Paystack, Flutterwave, and future</tspan>
+    <tspan x="124" dy="46">providers through one reliable Python SDK.</tspan>
+  </text>
+
+  <g transform="translate(120 866)">
+    <rect width="260" height="150" rx="22" fill="#F3FAF6" stroke="#DCE8DF"/>
+    <circle cx="42" cy="42" r="17" fill="#DFF8EC"/>
+    <path d="M35 42H49M42 35V49" stroke="#04A66A" stroke-width="4.2" stroke-linecap="round"/>
+    <text x="28" y="94" fill="#101D35" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="850">Single contract</text>
+    <text x="28" y="123" fill="#647267" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="550">A unified payment API</text>
+  </g>
+  <g transform="translate(410 866)">
+    <rect width="260" height="150" rx="22" fill="#F3FAF6" stroke="#DCE8DF"/>
+    <circle cx="42" cy="42" r="17" fill="#DFF8EC"/>
+    <path d="M32 49C41 28 54 28 62 49" stroke="#04A66A" stroke-width="4.2" stroke-linecap="round"/>
+    <text x="28" y="94" fill="#101D35" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="850">Smart routing</text>
+    <text x="28" y="123" fill="#647267" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="550">Fallback and balancing</text>
+  </g>
+  <g transform="translate(700 866)">
+    <rect width="260" height="150" rx="22" fill="#F3FAF6" stroke="#DCE8DF"/>
+    <circle cx="42" cy="42" r="17" fill="#DFF8EC"/>
+    <path d="M32 42H52M52 42L45 35M52 42L45 49" stroke="#04A66A" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="28" y="94" fill="#101D35" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="850">Async Python</text>
+    <text x="28" y="123" fill="#647267" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="550">Typed SDK models</text>
+  </g>
+
+  <rect x="120" y="1092" width="840" height="88" rx="24" fill="url(#dark)"/>
+  <text x="164" y="1148" fill="#EAFEF6" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="780">Start building</text>
+  <rect x="414" y="1110" width="330" height="52" rx="14" fill="#08131C" stroke="#284D62"/>
+  <text x="444" y="1144" fill="#EAFEF6" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700">pip install paybridge</text>
+  <text x="794" y="1145" fill="#6AF8D4" font-family="Inter, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="850">Ship faster →</text>
+</svg>

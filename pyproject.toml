@@ -4,14 +4,22 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "paybridge"
-version = "0.1.3"
+version = "0.1.4"
 description = "Unified payment gateway integration for Python"
 readme = "README.md"
+authors = [
+  {name = "Sezonsu Zinsu", email = "you@example.com"}
+]
 requires-python = ">=3.10"
 dependencies = [
     "httpx>=0.27",
     "pydantic>=2.0",
 ]
+
+[project.urls]
+Documentation = "https://paybridgedocs.vercel.app/"
+Repository = "https://github.com/zinsu-moni/paybridge"
+
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["paybridge*"]

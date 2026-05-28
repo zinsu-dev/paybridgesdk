@@ -21,6 +21,7 @@ import {
   Zap,
 } from "lucide-react";
 import React, { useMemo, useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 const navigation = [
   {

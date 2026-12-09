@@ -321,18 +321,10 @@ function App() {
 
   return (
     <div className="docs-shell">
-      <div className="announce">
-        <span className="announce-pill">New</span>
-        <p>
-          PayBridge multi-gateway routing is stable — priority, round-robin, load-balance and fallback included.
-        </p>
-        <a href="#multi-gateway">Learn more →</a>
-      </div>
-
       <header className="topbar">
         <div className="progress" style={{ transform: `scaleX(${progress})` }} aria-hidden="true" />
         <a className="brand" href="#overview" aria-label="PayBridge documentation home">
-          <img src="/paybridge-r-logo.svg" alt="PayBridge logo" className="brand-logo" />
+          <img src="/paybridge-logo.png" alt="PayBridge logo" className="brand-logo" />
           <span className="brand-text">
             <strong>PayBridge</strong>
             <small>Documentation</small>
@@ -586,7 +578,7 @@ function App() {
 
         <footer className="footer">
           <div className="footer-brand">
-            <img src="/paybridge-mark.svg" alt="PayBridge logo" className="brand-logo sm" />
+            <img src="/paybridge-logo.png" alt="PayBridge logo" className="brand-logo sm" />
             <div>
               <strong>PayBridge Docs</strong>
               <p>One API for every gateway. Built for Python developers.</p>
@@ -639,7 +631,13 @@ function Hero() {
   return (
     <section id="overview" className="hero">
       <div className="hero-copy">
-        <img src="/paybridge-logo.svg" alt="PayBridge — One API Every Gateway" className="hero-logo" />
+        <div className="hero-brand">
+          <img src="/paybridge-logo.png" alt="PayBridge logo" className="hero-logo" />
+          <div className="hero-wordmark">
+            <strong>PayBridge</strong>
+            <span>ONE API EVERY GATEWAY</span>
+          </div>
+        </div>
         <div className="hero-kicker">
           <Zap size={16} />
           Unified Python payments

@@ -53,32 +53,6 @@ code {
 
 .docs-shell { min-height: 100vh; }
 
-/* Announcement — flat */
-.announce {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  min-height: 40px;
-  padding: 8px 20px;
-  background: var(--brand-deep);
-  color: #dbeeff;
-  font-size: 0.86rem;
-}
-.announce p { margin: 0; color: #bcd8f7; }
-.announce a { color: #fff; font-weight: 800; white-space: nowrap; }
-.announce a:hover { color: var(--accent); }
-.announce-pill {
-  border-radius: 999px;
-  background: var(--brand);
-  color: #fff;
-  padding: 3px 10px;
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
 /* Topbar */
 .topbar {
   position: sticky;
@@ -113,7 +87,6 @@ code {
   border-radius: 9px;
   display: block;
   object-fit: contain;
-  background: #fff;
 }
 .brand-logo.sm { width: 32px; height: 32px; }
 .brand-text strong, .brand-text small { display: block; line-height: 1.1; }
@@ -194,7 +167,7 @@ code {
 /* Sidebar */
 .sidebar {
   position: fixed;
-  top: 116px;
+  top: 76px;
   bottom: 0; left: 0;
   z-index: 20;
   width: 288px;
@@ -278,11 +251,33 @@ code {
   margin-bottom: 8px;
 }
 .hero-copy { min-width: 0; }
+.hero-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
 .hero-logo {
   display: block;
-  width: min(320px, 100%);
-  height: auto;
-  margin-bottom: 20px;
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+}
+.hero-wordmark strong {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 850;
+  letter-spacing: -0.02em;
+  color: var(--brand-ink);
+  line-height: 1;
+}
+.hero-wordmark span {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  color: var(--muted);
 }
 .hero-kicker {
   display: inline-flex;
@@ -666,10 +661,9 @@ tbody tr:hover td { background: var(--surface-soft); }
 }
 
 @media (max-width: 860px) {
-  .announce p { display: none; }
   .topbar { grid-template-columns: auto 1fr auto; gap: 14px; padding: 0 18px; min-height: 68px; }
   .top-search { display: none; }
-  .sidebar { top: 108px; }
+  .sidebar { top: 68px; }
   .mobile-menu, .sidebar-head { display: inline-grid; }
   .mobile-menu { grid-column: 3; justify-self: end; }
   .sidebar {
@@ -705,7 +699,9 @@ tbody tr:hover td { background: var(--surface-soft); }
 
 @media (max-width: 520px) {
   .brand small, .brand-version { display: none; }
-  .hero-logo { width: min(240px, 100%); }
+  .hero-brand { gap: 12px; }
+  .hero-logo { width: 56px; height: 56px; }
+  .hero-wordmark strong { font-size: 1.4rem; }
   .hero h1 { font-size: clamp(2.1rem, 11vw, 2.8rem); }
   .hero-actions { display: grid; }
   .button { width: 100%; }
